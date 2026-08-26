@@ -1,0 +1,8 @@
+## IDF Component Manager Manifest File
+dependencies:
+  ## Required IDF version
+  idf: '>=5.3'
+
+  waveshare/esp32_p4_platform: '*'
+  waveshare/esp_lcd_jd9365_10_1: '*'
+  espressif/led_strip: '^2.5.5'

@@ -1,0 +1,21 @@
+version: 0.1.0
+dependencies:
+  idf: ">=5.3"
+  brookesia_core:
+    public: true
+  esp_video: "1.4.1"
+  protocol_examples_common:
+    path: ${IDF_PATH}/examples/common_components/protocol_examples_common
+  espressif/mdns: "^1.0.3"
+  esp_wifi_remote:
+    version: "*"
+  espressif/esp_hosted:
+    # 精确钉死在 2.12.9（原本 lock 里就是这个版本，已验证可用）：
+    #   - 3.x 改了 Kconfig，esp_wifi_remote 的注入头找不到 CONFIG_WIFI_RMT_* 而编译失败
+    #   - 2.12.12 的 Kconfig 用了 $(ESP_IDF_VERSION) 宏，在 IDF 5.5 下展开为空、kconfgen 报错
+    # 升级需要连 C6 从机固件一起换，别顺手放开这个约束。
+    version: "==2.12.9"
+  espressif/cjson:
+    version: "^1.7.15"
+    rules:
+      - if: "idf_version >= 6.0"

@@ -1,0 +1,13 @@
+
+# ESP-IDF 构建产物与自动生成内容
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+dist/
+
+# 本地工具配置
+.vscode/
+.claude/
+.clangd
+.cache/
