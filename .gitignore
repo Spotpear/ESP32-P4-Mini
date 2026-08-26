@@ -1,0 +1,29 @@
+# Binaries
+*.bin
+*.elf
+*.map
+*.hex
+
+# Build outputs
+build/
+sdkconfig
+sdkconfig.old
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ESP-IDF
+managed_components/
+dependencies.lock
+
+# Embedded git repos
+**/.git/
+
+# Logs
+*.log

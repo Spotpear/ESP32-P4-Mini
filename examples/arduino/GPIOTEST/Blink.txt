@@ -1,0 +1,1 @@
+Sweep every usable ESP32-P4 GPIO, driving each one HIGH then LOW in turn.
