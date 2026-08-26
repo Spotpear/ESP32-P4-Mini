@@ -2,17 +2,17 @@
 
 [English Version](./README.md)
 
-这个示例演示了如何在 [ESP32-P4-Function-EV-Board](https://docs.espressif.com/projects/esp-dev-kits/zh_CN/latest/esp32p4/esp32-p4-function-ev-board/index.html) 开发板上运行 ESP-Brookesia Phone，并使用 `1024 x 600` 分辨率的 UI 样式表。
+这个示例演示了如何在 [ESP32-P4-Mini及其配套开发套件](https://spotpear.cn/shop/ESP32P4-C6-MINI-32MB-PSRAM-32MB-Flash-OV5647-4.3inch-480x800-10.1inch-800x1280/ESP32-P4-MINI-A.html) 开发板上运行 ESP-Brookesia Phone，并使用 `1024 x 600` 分辨率或`480 x 800`的 UI 样式表。
 
 ## 入门指南
 
 ### 硬件要求
 
-* 一个配有 `1024 x 600` 分辨率 LCD 屏幕的 ESP32-P4-Function-EV-Board 开发板。
+* 一个ESP32-P4-Mini及其配套开发套件。
 
 ### ESP-IDF 要求
 
-- 此示例支持 IDF release/v5.3 及更高的分支。默认情况下，它在 IDF release/v5.3 上运行。
+- 此示例支持 IDF release/v5.5.4 及更高的分支。默认情况下，它在 IDF release/v5.3 上运行。
 - 请按照 [ESP-IDF 编程指南](https://docs.espressif.com/projects/esp-idf/zh_CN/latest/esp32/get-started/index.html) 设置开发环境。**我们强烈建议**您 [构建第一个项目](https://docs.espressif.com/projects/esp-idf/zh_CN/latest/esp32/get-started/index.html#build-your-first-project)，以熟悉 ESP-IDF 并确保环境设置正确。
 
 ### 获取 esp-brookesia 仓库
@@ -25,7 +25,7 @@ git clone --recursive https://github.com/espressif/esp-brookesia.git
 
 ### 配置
 
-  运行 ``idf.py menuconfig`` 并修改 esp-brookesia 配置。
+  默认为`1024 x 600`分辨率屏幕，若要修改为`480 x 800`运行 ``idf.py menuconfig`` 并修改 esp-brookesia 配置。
 
 ## 如何使用示例
 
