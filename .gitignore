@@ -1,5 +1,7 @@
-# Binaries
-*.bin
+# Binaries (exclude firmware folder)
+build/*.bin
+build/*.elf
+build/*.map
 *.elf
 *.map
 *.hex
