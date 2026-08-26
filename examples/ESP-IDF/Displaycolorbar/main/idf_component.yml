@@ -1,0 +1,4 @@
+## IDF Component Manager Manifest File
+dependencies:
+  waveshare/esp32_p4_platform: '*'
+  waveshare/esp_lcd_jd9365_10_1: '*'
