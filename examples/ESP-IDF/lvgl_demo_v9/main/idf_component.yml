@@ -3,3 +3,5 @@ dependencies:
   lvgl/lvgl:
     version: "^9.*"
     public: true
+  waveshare/esp32_p4_platform:
+    version: "*"
