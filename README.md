@@ -117,7 +117,7 @@ Please refer to individual example directories for license information.
 ## Purchase
 
 The ESP32-P4-Mini development board and accessories can be purchased from:
-- [Spotpear](https://spotpear.cn/shop/ESP32P4-C6-MINI-32MB-PSRAM-32MB-Flash-OV5647-4.3inch-480x800-10.1inch-800x1280/ESP32-P4-MINI-A.html)
+- [Spotpear (斑梨电子)](https://spotpear.cn/shop/ESP32P4-C6-MINI-32MB-PSRAM-32MB-Flash-OV5647-4.3inch-480x800-10.1inch-800x1280/ESP32-P4-MINI-A.html)
 
 ---
 

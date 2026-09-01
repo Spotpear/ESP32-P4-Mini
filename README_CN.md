@@ -117,7 +117,7 @@ idf.py -p PORT flash monitor
 ## 购买渠道
 
 ESP32-P4-Mini 开发板及配件可从以下渠道购买：
-- [微雪电子 Spotpear](https://spotpear.cn/shop/ESP32P4-C6-MINI-32MB-PSRAM-32MB-Flash-OV5647-4.3inch-480x800-10.1inch-800x1280/ESP32-P4-MINI-A.html)
+- [斑梨电子 Spotpear](https://spotpear.cn/shop/ESP32P4-C6-MINI-32MB-PSRAM-32MB-Flash-OV5647-4.3inch-480x800-10.1inch-800x1280/ESP32-P4-MINI-A.html)
 
 ---
 
