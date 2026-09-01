@@ -2,9 +2,11 @@
 # ESP-IDF 构建产物与自动生成内容
 build/
 managed_components/
+dependencies.lock
 sdkconfig
 sdkconfig.old
 dist/
+firmware_export/
 
 # 本地工具配置
 .vscode/
