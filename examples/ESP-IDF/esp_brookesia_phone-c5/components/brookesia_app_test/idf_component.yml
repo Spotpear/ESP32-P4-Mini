@@ -1,0 +1,8 @@
+version: 0.1.0
+dependencies:
+  idf: ">=5.3"
+  brookesia_core:
+    public: true
+  espressif/led_strip: "^2.5.5"
+  esp32_p4_platform:
+    version: "*"
